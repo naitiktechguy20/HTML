@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naitik Singhal | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="top">
+    <h1>Naitik Singhal</h1>
+    <p>First-year B.Tech student</p>
+    <p>I am learning HTML and CSS.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about" class="about">
+      <div>
+        <h2>About Me</h2>
+        <p>Hello! I am a first-year B.Tech student. I enjoy learning how websites are made, and I am currently learning the basics of HTML and CSS. In my free time, I like playing football and listening to music.</p>
+      </div>
+      <figure>
+        <img src="C:\Users\KIIT\Desktop\Naitik pic.jpeg" alt="Profile photo of Naitik Singhal" width="180" height="150">
+        <figcaption>Your Photo</figcaption>
+      </figure>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>GitHub</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" minlength="2" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" placeholder="Enter your age" min="5" max="120" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" minlength="10" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Naitik Singhal. Made with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
