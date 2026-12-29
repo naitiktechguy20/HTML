@@ -1,0 +1,126 @@
+/* Colour palette:
+   blue #1a4fc4, light grey #f1f3f7, dark #111111, white #ffffff */
+
+/* Element selectors */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+header {
+  padding: 30px 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #1a4fc4;
+}
+
+header h1,
+header p {
+  margin: 4px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 12px;
+  background-color: #f1f3f7;
+}
+
+nav a {
+  color: #1a4fc4;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #1a4fc4;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+img {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  font: inherit;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 4px;
+  color: #ffffff;
+  background-color: #1a4fc4;
+  font: inherit;
+  cursor: pointer;
+}
+
+footer {
+  padding: 10px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #111111;
+}
+
+/* Class selectors */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.about div {
+  flex: 1 1 300px;
+}
+
+.skill-list li::marker {
+  color: #1a4fc4;
+}
+
+/* ID selector */
+#contact {
+  padding-top: 10px;
+  border-top: 1px solid #dddddd;
+}
